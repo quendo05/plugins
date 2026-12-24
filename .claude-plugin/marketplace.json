@@ -1,0 +1,14 @@
+{
+  "name": "sidequest",
+  "description": "code a small piece yourself while the agent builds the rest.",
+  "owner": {
+    "name": "quendo05"
+  },
+  "plugins": [
+    {
+      "name": "sidequest",
+      "source": "./",
+      "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to."
+    }
+  ]
+}

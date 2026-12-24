@@ -1,0 +1,12 @@
+{
+  "name": "sidequest",
+  "version": "0.1.0",
+  "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to.",
+  "author": {
+    "name": "quendo05"
+  },
+  "homepage": "https://github.com/quendo05/sidequest",
+  "repository": "https://github.com/quendo05/sidequest",
+  "license": "MIT",
+  "keywords": ["learning", "practice", "notes", "quiz", "subagents"]
+}
