@@ -71,10 +71,6 @@ nothing is committed unless you ask.
 
 each skill is one short markdown file. want harder quests, notes in another folder, or no difficulty question? fork it and change the line.
 
-## credits
-
-the shape of this repo, small skills that do one thing and call each other, comes from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by lauren tan. go install that too.
-
 ## license
 
 MIT

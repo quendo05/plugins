@@ -38,6 +38,10 @@ then install the plugins you want:
 3. add a row to the table above.
 4. run `claude plugin validate .` and `claude plugin validate ./my-plugin`.
 
+## credits
+
+the shape of this repo comes from lauren tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) and the [cursor/plugins](https://github.com/cursor/plugins) repo it lives in: one folder per plugin, and small skills that do one thing and call each other. go install pstack too.
+
 ## license
 
 each plugin has its own license file.
