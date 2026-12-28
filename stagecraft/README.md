@@ -21,6 +21,7 @@ in claude code:
 | [`/stagecraft:script`](./skills/script/SKILL.md) | you know the material and need the words, with a time plan. |
 | [`/stagecraft:brief`](./skills/brief/SKILL.md) | the script stands and another chat should build the slides. |
 | [`/stagecraft:looks`](./skills/looks/SKILL.md) | you don't know yet how it should look and want a few very different samples. |
+| [`/stagecraft:build`](./skills/build/SKILL.md) | you want the deck built, or a slide changed. |
 
 ### examples
 
