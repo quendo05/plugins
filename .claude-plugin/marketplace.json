@@ -1,13 +1,13 @@
 {
-  "name": "sidequest",
-  "description": "code a small piece yourself while the agent builds the rest.",
+  "name": "quendo-plugins",
+  "description": "my claude code plugins, one folder each.",
   "owner": {
     "name": "quendo05"
   },
   "plugins": [
     {
       "name": "sidequest",
-      "source": "./",
+      "source": "./sidequest",
       "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to."
     }
   ]

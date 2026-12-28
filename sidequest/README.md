@@ -1,0 +1,80 @@
+# sidequest
+
+agents write most of the code now. you read the diff, it looks fine, you merge it. three months later you open the file and can't say how any of it works.
+
+**sidequest keeps you in the code.** the agent builds the feature in the background. meanwhile you write one small piece of it yourself, picked to be easy and to stay out of the agent's way. when you're both done, you get feedback on your code and a page of notes you can come back to.
+
+it won't make you faster. on a small feature the agent finishes long before you do. that's fine, your piece waits for you.
+
+## install
+
+in claude code:
+
+```
+/plugin marketplace add quendo05/quendo-plugins
+/plugin install sidequest@quendo-plugins
+```
+
+## get started
+
+open a project and ask for a feature you want to understand:
+
+```
+/sidequest:quest add due dates to my task cli. i'm still pretty new to javascript
+```
+
+you get a quest with a file, a few examples, and a command that checks your work. open the file and start typing. then say:
+
+- `hint` when you're stuck. hints come one step at a time, and you only see the solution if you ask for it.
+- `done` when claude should look at your code.
+- `skip` when you're not in the mood. claude writes the piece and carries on.
+
+## skills
+
+| skill | use it when |
+|---|---|
+| [`/sidequest:quest`](./skills/quest/SKILL.md) | you want to build something and write part of it yourself. |
+| [`/sidequest:notes`](./skills/notes/SKILL.md) | a feature, commit, or file already exists and you want questions and answers to look up later. |
+| [`/sidequest:quiz`](./skills/quiz/SKILL.md) | you want to find out what you still remember. asks one question at a time. |
+
+`quest` runs `notes` for you at the end.
+
+### examples
+
+```
+/sidequest:notes the last commit. i want to understand the undo logic later
+```
+
+```
+/sidequest:quiz due dates
+```
+
+you can also just say it. "give me something to code while you work" starts a quest.
+
+## what the notes look like
+
+notes land in `docs/learning/`, one file per feature. each one has a short summary, one example walked through the code, and five to eight questions with folded answers, so you can think before you look.
+
+they ask what you'll wonder when you come back: why it's done this way, what happens when the input is wrong, where to change something. they don't ask which files changed. git knows that.
+
+nothing is committed unless you ask.
+
+## principles
+
+- **your piece is real.** the feature calls the function you wrote. a practice exercise is the last resort.
+- **separate files.** you and the agent never write to the same file, so you can both work at once.
+- **your code stays yours.** claude tells you which input fails and leaves the fix to you.
+- **check the check.** claude solves your quest once in a temp folder before you see it, so a failing test means your code and not a broken test.
+- **a wrong note is worse than none.** answers are checked against the code, and a guess is marked as one.
+
+## make it yours
+
+each skill is one short markdown file. want harder quests, notes in another folder, or no difficulty question? fork it and change the line.
+
+## credits
+
+the shape of this repo, small skills that do one thing and call each other, comes from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by lauren tan. go install that too.
+
+## license
+
+MIT

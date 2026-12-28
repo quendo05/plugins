@@ -5,8 +5,8 @@
   "author": {
     "name": "quendo05"
   },
-  "homepage": "https://github.com/quendo05/sidequest",
-  "repository": "https://github.com/quendo05/sidequest",
+  "homepage": "https://github.com/quendo05/quendo-plugins/tree/main/sidequest",
+  "repository": "https://github.com/quendo05/quendo-plugins",
   "license": "MIT",
   "keywords": ["learning", "practice", "notes", "quiz", "subagents"]
 }
