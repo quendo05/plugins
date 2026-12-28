@@ -23,6 +23,7 @@ in claude code:
 | [`/stagecraft:looks`](./skills/looks/SKILL.md) | you don't know yet how it should look and want a few very different samples. |
 | [`/stagecraft:build`](./skills/build/SKILL.md) | you want the deck built, or a slide changed. |
 | [`/stagecraft:motion`](./skills/motion/SKILL.md) | something should move, or moves badly. |
+| [`/stagecraft:check`](./skills/check/SKILL.md) | you want to know what the audience will really see. |
 
 ### examples
 
