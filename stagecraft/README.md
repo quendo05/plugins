@@ -18,6 +18,7 @@ in claude code:
 | skill | use it when |
 |---|---|
 | [`/stagecraft:research`](./skills/research/SKILL.md) | you have a topic or a project and need the material for a talk, with proof for every claim. |
+| [`/stagecraft:script`](./skills/script/SKILL.md) | you know the material and need the words, with a time plan. |
 
 ### examples
 
