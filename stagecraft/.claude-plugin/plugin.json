@@ -1,0 +1,12 @@
+{
+  "name": "stagecraft",
+  "version": "0.1.0",
+  "description": "make a talk in two halves: get the content right first, then build clean slides that move only where it helps the story.",
+  "author": {
+    "name": "quendo05"
+  },
+  "homepage": "https://github.com/quendo05/quendo-plugins/tree/main/stagecraft",
+  "repository": "https://github.com/quendo05/quendo-plugins",
+  "license": "MIT",
+  "keywords": ["presentation", "powerpoint", "pitch", "research", "slides", "design"]
+}

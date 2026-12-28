@@ -9,6 +9,11 @@
       "name": "sidequest",
       "source": "./sidequest",
       "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to."
+    },
+    {
+      "name": "stagecraft",
+      "source": "./stagecraft",
+      "description": "make a talk in two halves: get the content right first, then build clean slides that move only where it helps the story."
     }
   ]
 }

@@ -7,6 +7,7 @@ my claude code plugins. each one is its own folder at the root of this repo, wit
 | plugin | what it does |
 |---|---|
 | [sidequest](./sidequest/) | the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to. |
+| [stagecraft](./stagecraft/) | make a talk in two halves: get the content right first, then build clean slides that move only where it helps the story. |
 
 ## install
 
@@ -20,6 +21,7 @@ then install the plugins you want:
 
 ```
 /plugin install sidequest@quendo-plugins
+/plugin install stagecraft@quendo-plugins
 ```
 
 ## add a plugin
