@@ -19,6 +19,7 @@ in claude code:
 |---|---|
 | [`/stagecraft:research`](./skills/research/SKILL.md) | you have a topic or a project and need the material for a talk, with proof for every claim. |
 | [`/stagecraft:script`](./skills/script/SKILL.md) | you know the material and need the words, with a time plan. |
+| [`/stagecraft:brief`](./skills/brief/SKILL.md) | the script stands and another chat should build the slides. |
 
 ### examples
 
