@@ -1,49 +1,41 @@
 ---
 name: check
-description: "Look at a finished deck the way the audience will: render every slide, film the animations, and compare it with the brief. Use for \"check the presentation\", \"does anything overlap\", \"is it ready for tomorrow\", \"schau nochmal über die Folien\", \"passt alles auf den Folien\". Runs on Windows with PowerPoint; elsewhere it checks still images only."
+description: "Look at a finished deck the way the audience will: every slide as an image, every animation as film, and the look against the fixed values. Use for \"check the presentation\", \"does anything overlap\", \"is it ready for tomorrow\", \"schau nochmal über die Folien\", \"passt alles auf den Folien\"."
 ---
 
 # Check
 
 **The code says what you meant. The picture says what the audience gets.**
 
-## 1. Render every slide
+## 1. Every slide as an image
 
-```
-powershell -NoProfile -ExecutionPolicy Bypass -File <this skill>/scripts/render.ps1 -Deck deck.pptx -Out <temp folder>
-```
+Export the slides through the user's own PowerPoint, because only there the fonts and line breaks are the real ones. Without PowerPoint, use what the pptx skill offers and say that motion wasn't checked.
 
-This uses the user's own PowerPoint, so fonts and line breaks are the real ones. It works on a copy, and the deck may stay open. It prints text that overflows, wraps, or is under 18 pt, shapes outside the slide, and lines that don't meet between two slides. Each of these is a lead. A source line at 12 pt or a dot waiting outside the slide is fine.
+Work on a copy, open it read-only, and close only what you opened. If PowerPoint was running before, it keeps running.
 
-Without PowerPoint, render through the pptx skill and say that motion wasn't checked.
-
-Look at `overview.png` first for rhythm: do titles sit in the same place, does one slide look like it comes from another deck? Then open every slide at full size:
+Put all slides next to each other first. Do they look like one deck, does the picture carry through, are titles at the same height? Then look at each one alone:
 
 - text on lines, text on text, things nearly touching
-- a word or a number split over two lines
-- a line, an arrow, or a label that points at nothing
-- a slide that needs an explanation to make sense of the picture
-- a slide you could leave out
+- a title, a word, or a number that wraps where it shouldn't
+- a line or an arrow that points at nothing, or that ends just before the edge. A line that leaves the slide runs a little past it
+- two things in the main color, or a soft accent that shouts
+- something you could leave out
 
-## 2. Film what moves
+## 2. Every animation as film
 
-```
-powershell -NoProfile -ExecutionPolicy Bypass -File <this skill>/scripts/film.ps1 -Deck deck.pptx -Slides 4,5 -Out <temp folder>
-```
+Export the slides that move as a video and look at frames, two per second, closer where it is fast.
 
-Look at `frames.png`. Is the start state right, does the order match the notes, does anything cover something while it moves, does the loop run on without a jump? For something fast, film one slide with `-Every 0.1`.
+- PowerPoint plays the first click at once when it exports. Delay the clicks by two seconds in the copy, or you never see the state before them.
+- Leave out slides with long loops, or shorten the loop in the copy.
 
-Film a few slides at a time. Filming takes about as long as the slides play.
+Is the first state right? Does what should stay really travel, or does it fade out and in? Does the order match the notes? Does anything jump?
 
-## 3. Compare with the brief
+## 3. Against the look
 
-- Every number, name, and quote matches `deck-brief.md` or the script, with its condition.
-- Every slide has its notes, and `[CLICK]` stands where a click is.
-- Required sections are there, and the order is right.
-- Sources and photo credits are there. Nothing on the slides is private.
+Compare with the tables in [build](../build/SKILL.md): ground, main color, soft accent, type, sizes, places, words per slide. Then compare every number and name with the source.
 
 ## 4. Fix and look again
 
-Fix what is wrong in the generator, build again, and render the slides that changed. If you only came to check, list the problems and change nothing.
+Fix the build code, build again, and look again at what changed. If you only came to check, list the problems and change nothing.
 
-**Reply:** what you found and fixed, what you looked at as an image and what as film, and what nobody has tested: a live run-through on the laptop that will be used, with a timer. Never say "tested" for something you only rendered.
+**Reply:** what you fixed, what you saw as image and what as film, and what nobody has tried: a live run on the laptop that will be used.
