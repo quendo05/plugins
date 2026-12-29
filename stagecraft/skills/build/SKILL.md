@@ -31,6 +31,7 @@ A dark ground only if the user asks for one: ground `0B2A31`, text `F7F3EA`, qui
 |---|---|---|---|
 | Title | Segoe UI Semibold | 38 pt, one line | 0.9, 0.7 |
 | Cover title | Segoe UI Semibold | 60 pt, two or three lines | 0.9, 1.0 |
+| Second line, if one is needed | Segoe UI, quiet | 24 pt | 0.9, 1.45, or right below the cover title |
 | Statement | Segoe UI Semibold | 54 pt | 0.9, 1.3 |
 | Huge number | Segoe UI Semibold | 160 to 240 pt | 0.9 from the left |
 | Text | Segoe UI | 24 pt, never under 18 | in line with the title or the picture |
