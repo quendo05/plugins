@@ -25,7 +25,7 @@ Put all slides next to each other first. Do they look like one deck, does the pi
 
 Export the slides that move as a video and look at frames, two per second, closer where it is fast.
 
-- PowerPoint plays the first click at once when it exports. Delay the clicks by two seconds in the copy, or you never see the state before them.
+- PowerPoint plays the first click at once when it exports. Delay the clicks by two seconds in the copy, or you never see the state before them. Slides that only wait for a click to the next one get two seconds of their own.
 - Leave out slides with long loops, or shorten the loop in the copy.
 
 Is the first state right? Does what should stay really travel, or does it fade out and in? Does the order match the notes? Does anything jump?
