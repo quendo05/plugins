@@ -1,57 +1,80 @@
 ---
 name: build
-description: "Build or change a clean, minimal PowerPoint deck: one message per slide, few words, no boxes, one visual idea from start to end. Use for \"build the presentation from the brief\", \"make me clean slides\", \"change slide 6\", \"minimalist but eye-catching\", \"bau die Präsentation\", \"mach die Folien cleaner\", \"Folie 5 anpassen\". Use looks to choose a style and motion for animation."
+description: "Build or change a PowerPoint in one fixed look: clean white, one main color with a soft second accent, few words, one huge number, and one big simple picture that stays on stage and changes from slide to slide. Use for every presentation unless the user names another style: \"make me a presentation about X\", \"build the slides from the brief\", \"change slide 6\", \"mach mir eine Präsentation\", \"bau die Folien\", \"Folie 5 anpassen\"."
 ---
 
 # Build
 
-**Every slide shows one thing. Whatever doesn't help show it comes off.**
+**One look, every time. The topic brings the picture, the skill brings everything else.**
 
-Read the pptx skill first if there is one. It knows the file format and its traps. Where its design advice differs from the rules below (cards, icons in circles, a different layout on every slide), these rules win.
+It aims for a slide you understand in three seconds: one sentence, one picture, a lot of calm around it. Don't offer other styles and don't improve on these values. They are the point of this skill: two decks on different topics look like they come from the same hand. Only the user's own words or a brand they name change something here.
 
-## Style
+If a pptx skill is there, use it for the file format and not for design.
 
-- **One message per slide, and the title says it.** "When the network drops, the buffer waits", not "Buffer".
-- **About 25 words at most.** The explanation goes into the speaker notes. If it doesn't fit, cut words. Don't shrink them.
-- **No boxes, cards, frames, or decoration.** Group things by position and white space. A shape is there because it stands for something, and then it stands for the same thing on every slide.
-- **One idea carries the deck.** A line, a shape, a place. If a line leaves a slide on the right, it enters the next one at the same height, width, and color.
-- **White space is part of the picture.** Use white or one calm background, one leading color, and one accent.
-- **Red means something broke.** Use it for that and for nothing else.
-- **Big and small.** Titles from 36 pt, text from 18 pt, sources 12 pt. A number that matters may fill half the slide.
-- **Real things over symbols.** A photo of the machine or a screenshot of the prototype beats an icon. Crop it and give it room.
-- **Tables and charts are native and plain.** No grid lines. Color only the row or bar you talk about.
-- **Editable.** Real text, shapes, and charts, with colors and fonts in the theme.
-- **The last slide is quiet.** It stays up during the questions, so it holds the questions, a thank you, or the one result to remember. No filler sentence.
+## The look
+
+The slide is 13.333 × 7.5 inches. Put colors and fonts into the theme, so they can be changed in one place.
+
+| | Color | Use |
+|---|---|---|
+| Ground | `FFFFFF` | clean white on every slide, nothing on it but the content |
+| Text | `1D1D1F` | titles and text |
+| Quiet | `5F5F66`, shapes `D2D2D7` | second line, sources, whatever waits or is switched off |
+| **Main color** | `0071E3` | the one thing that matters on the slide |
+| Soft accent | `9CCBFA`, large areas `E8F2FD` | the second thing: water, shade, a group, small parts of the picture |
+
+The soft accent supports and never competes. Seen from the last row, only the main color stands out. If the topic or a brand asks for another main color, take it and use a pale, calm tint next to it, never a second loud color. Red `BC1818` only shows that something broke or is missing, small and rarely.
+
+A dark ground only if the user asks for one: ground `0B2A31`, text `F7F3EA`, quiet `9DB4B8`, main `FF6B4A`, soft `FFE9A0`.
+
+| | Type | Size | Place (x, y, in inches) |
+|---|---|---|---|
+| Title | Segoe UI Semibold | 38 pt, one line | 0.9, 0.7 |
+| Cover title | Segoe UI Semibold | 60 pt, two or three lines | 0.9, 1.0 |
+| Statement | Segoe UI Semibold | 54 pt | 0.9, 1.3 |
+| Huge number | Segoe UI Semibold | 160 to 240 pt | 0.9 from the left |
+| Text | Segoe UI | 24 pt, never under 18 | in line with the title or the picture |
+| Source | Segoe UI, quiet | 12 pt | 0.9, 6.85 |
+
+Everything is left-aligned at 0.9 inches. Lines in the picture are 6 pt for the main one, 3 pt for drawing, 1 pt for helpers. If a drawing grows or shrinks between slides, build it from filled shapes, because line widths don't scale along.
+
+## The slide
+
+- **The title says the message.** "The arm acts on its own", not "Arm control".
+- **About 20 words.** The explanation belongs in the notes. If it doesn't fit, cut words, don't shrink them.
+- **One picture, and it is big.** It takes about half the slide and may run out of it. Around it there is nothing.
+- **Flat and simple.** Few shapes with soft curves, filled or drawn with one thick line. No gradients, shadows, frames, cards, or rows of small icons. A box is there only if it is one in real life.
+- **The main color marks one thing per slide,** and it means the same through the whole deck, for example "in use" against grey for "not in use". On the cover the picture itself wears it. Next to a picture in the main color, a huge number stays dark.
+- **One huge number per slide.** A comparison may have two, the lesser one in grey.
+- **Numbers become things.** 340 devices are 340 dots, two thirds are two thirds of the picture. A plain chart is the second choice: native, no grid, one bar in the main color.
+
+## The picture
+
+Before you build, find the one picture that carries the whole deck. It comes from the topic, and it can do all of this:
+
+1. It stands on the cover, big.
+2. It changes for every message: it opens, fills, splits, moves closer, loses a part.
+3. It is there on the last slide, changed by what the audience knows now.
+
+Often it is the thing itself, such as an animal, a machine, or a bridge. Often it is one line that becomes the route, the wave, or the timeline. Small parts like dots or drops travel with it and get counted, sorted, and lit.
+
+Write one line per slide first: message, what the picture does, what stays from the slide before. If a slide needs a new picture, look for a better one for the whole deck.
 
 ## Build it
 
-1. Read `deck-brief.md` if there is one, all of it. Facts, numbers, and quotes come from there. Don't add any. If there is no brief, settle audience, length, and message with the user in one question.
-2. If no look is chosen, run [looks](../looks/SKILL.md). If one is chosen but never tried on this content, build three slides, show them, and wait, unless the user asked for everything at once.
-3. Keep the generator in the project, for example in `deck-src/`. A script in a temp folder is gone when the user wants a change next week. Copy `deck.js` and `draw.js` there too, since the plugin's own folder changes with every update.
-4. Build the rest. Put the spoken text into the notes, with `[CLICK]` where one is due.
-5. Add movement with the [motion](../motion/SKILL.md) skill, only where the brief or the content calls for it.
-6. Run [check](../check/SKILL.md). Look at every slide before the user does.
+1. Read `deck-brief.md` if there is one. Facts, numbers, and quotes come from the brief or the user. Add none. If two of them don't fit together, say so. If you have neither, ask once for audience, length, and message.
+2. Build with `pptxgenjs` or whatever is there. Everything stays editable: real text, native shapes and charts. Keep the build code in the project folder, not in a temp folder.
+3. Name the shapes. Whatever stays from slide to slide has the same name on both, starting with `!!`. [motion](../motion/SKILL.md) needs that.
+4. Put the spoken text in the notes, with `[CLICK]` where one is due.
+5. Add the movement with [motion](../motion/SKILL.md), then look at everything with [check](../check/SKILL.md).
 
-### Start from the scripts
-
-[`scripts/deck.js`](./scripts/deck.js) sets up the theme, three layouts (`opening`, `page`, `number`), and the notes. [`scripts/draw.js`](./scripts/draw.js) comes with it and draws what pptxgenjs makes hard, all as editable shapes: straight lines between any two points, smooth lines through many, and outlines from an SVG path. They need `pptxgenjs`, which brings `jszip` along.
-
-```js
-const { C, slide, text, line, flow, svg, save } = require('./deck.js')({ title: 'My talk', colors: { lead: '004876' } });
-const s = slide('page', 'When the network drops, the buffer waits', { label: 'Solution', source: 'Own test', notes: 'Spoken text. [CLICK] More.' });
-flow(s, [[0, 4], [4.7, 3.2], [13.333, 4.6]], { name: 'Path@l1.2w0.1', width: 6 });
-text(s, 'Buffer', 4, 2.4, 3, 0.5, { fontSize: 24, color: C.lead });
-save('deck.pptx');
-```
-
-The canvas is 13.333 by 7.5 inches. A line from 0 to 13.333 reaches both borders. Take colors from `C`, so the user can change them in one place in PowerPoint. Put build, animate, and render into one command, because you will run them many times.
+If the story is a place, a machine, or a system one could walk through, and the user wants to impress, offer [camera-ride](../camera-ride/SKILL.md) in one sentence. It is the same look in 3D.
 
 ## Change it
 
 - **Touch only the slides the user named.** If others have the same problem, say so and leave them alone.
-- **A question is not an order.** "Would it make sense to", "give me ideas", and "just tell me" get an answer and no new file.
-- **Never lose their version.** A new direction gets a new file, such as `_v2`. Small corrections go into the current file. Before you regenerate a deck, check whether it changed since your last build. If the user edited it by hand, carry their edits over first.
-- **The file may be open.** A `~$name.pptx` next to it means PowerPoint has it. Save under a new name beside it and say so.
-- **Something looks off to them.** Fix the cause, not only the spot. If a line doesn't meet on one border, look at all of them.
+- **A question is not an order.** "Would it make sense to" and "give me ideas" get an answer and no new file.
+- **Never lose their version.** A new direction gets a new file, such as `_v2`. If the user edited the deck by hand, carry their edits over first.
+- **The file may be open.** A `~$name.pptx` next to it means PowerPoint has it. Save under a new name and say so.
 
-**Reply:** a link, what is on the slides now, the number of clicks, and what the user has to settle before the talk: open facts, and permission for logos, photos, and names. Say what you looked at as images or film, and that nobody has clicked through it live yet.
+**Reply:** a link, the picture and what it does on each slide, the clicks, what the user has to settle before the talk, and that nobody has clicked through it live yet.
