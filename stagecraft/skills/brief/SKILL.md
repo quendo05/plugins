@@ -38,7 +38,7 @@ Don't add facts, numbers, or quotes that aren't in here. Don't change or estimat
 If something doesn't fit, cut text. Don't shrink it. If something is unclear, ask.
 
 ## Look
-<What the user has chosen or named as a model: file, website, colors, fonts. Otherwise: "open, use the looks skill".>
+<What the user has chosen or named as a model: file, website, colors, fonts. Otherwise: "the fixed look of the build skill", or "camera-ride" for 3D.>
 <What the look has to survive: a bright hall, a weak projector, being read as a PDF.>
 
 ## Time
@@ -75,4 +75,4 @@ The brief now holds the spoken text. If the user changes the script later, updat
 
 Plan movement for the few slides where the order or the flow is the message. The [motion](../motion/SKILL.md) skill has the rules.
 
-**Reply:** a link, the number of slides, and the decisions you made for the user that they may want to change. Suggest opening a new chat in the same folder and typing `/stagecraft:looks`, or `/stagecraft:build` if the look is settled.
+**Reply:** a link, the number of slides, and the decisions you made for the user that they may want to change. Suggest opening a new chat in the same folder and typing `/stagecraft:build`, or `/stagecraft:camera-ride` for a deck in 3D.
