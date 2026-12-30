@@ -34,6 +34,8 @@ you get a quest with a file, a few examples, and a command that checks your work
 | skill | use it when |
 |---|---|
 | [`/sidequest:quest`](./skills/quest/SKILL.md) | you want to build something and write part of it yourself. |
+| [`/sidequest:lore`](./skills/lore/SKILL.md) | an agent changed something, or is still changing it, and you want it explained step by step. |
+| [`/sidequest:dojo`](./skills/dojo/SKILL.md) | you want to try the idea behind a change yourself, in small challenges away from the project. |
 | [`/sidequest:notes`](./skills/notes/SKILL.md) | a feature, commit, or file already exists and you want questions and answers to look up later. |
 | [`/sidequest:quiz`](./skills/quiz/SKILL.md) | you want to find out what you still remember. asks one question at a time. |
 
@@ -47,6 +49,16 @@ you get a quest with a file, a few examples, and a command that checks your work
 
 ```
 /sidequest:quiz due dates
+```
+
+is an agent busy with something big? open a second session in the same project and ask there. neither skill edits the project.
+
+```
+/sidequest:lore what is the agent changing right now?
+```
+
+```
+/sidequest:dojo give me a challenge on the retry logic
 ```
 
 you can also just say it. "give me something to code while you work" starts a quest.
