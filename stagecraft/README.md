@@ -13,7 +13,7 @@ clean white. one main color, one soft second accent. few words, one huge number.
 in claude code:
 
 ```
-/plugin marketplace add quendo05/quendo-plugins
+/plugin marketplace add quendo05/plugins
 /plugin install stagecraft@quendo-plugins
 ```
 

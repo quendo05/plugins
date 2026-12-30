@@ -1,4 +1,4 @@
-# quendo-plugins
+# plugins
 
 my claude code plugins. each one is its own folder at the root of this repo, with its own `.claude-plugin/plugin.json`, readme, and skills.
 
@@ -14,7 +14,7 @@ my claude code plugins. each one is its own folder at the root of this repo, wit
 in claude code, add this repo once:
 
 ```
-/plugin marketplace add quendo05/quendo-plugins
+/plugin marketplace add quendo05/plugins
 ```
 
 then install the plugins you want:

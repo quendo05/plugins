@@ -11,7 +11,7 @@ it won't make you faster. on a small feature the agent finishes long before you 
 in claude code:
 
 ```
-/plugin marketplace add quendo05/quendo-plugins
+/plugin marketplace add quendo05/plugins
 /plugin install sidequest@quendo-plugins
 ```
 

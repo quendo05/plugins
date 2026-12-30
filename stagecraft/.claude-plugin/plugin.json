@@ -5,8 +5,8 @@
   "author": {
     "name": "quendo05"
   },
-  "homepage": "https://github.com/quendo05/quendo-plugins/tree/main/stagecraft",
-  "repository": "https://github.com/quendo05/quendo-plugins",
+  "homepage": "https://github.com/quendo05/plugins/tree/main/stagecraft",
+  "repository": "https://github.com/quendo05/plugins",
   "license": "MIT",
   "keywords": ["presentation", "powerpoint", "pitch", "research", "slides", "design"]
 }
