@@ -9,7 +9,7 @@ description: "Give the user small coding challenges on what an agent or project 
 
 Write in the user's language. Never edit the project: an agent may be working in it.
 
-1. Find the change: what the user names, otherwise uncommitted work, otherwise the last commit. Check `git worktree list` too, since an agent may be building in another worktree. If the work is unfinished, say so.
+1. Find the change: what the user names, otherwise uncommitted work here or in another worktree (`git worktree list`), otherwise the last commit. If the work is unfinished, say so.
 2. Pick the one idea the change depends on most. Say in two sentences what it is and where the project uses it.
 3. Create `~/sidequest/<project>/<idea>/`. Copy in only the code the challenge needs, and shorten it where you can. The agent's later edits can't break a copy. Leave out secrets and real data.
 4. Plan two or three challenges of 5 to 15 lines, each building on the last. Each needs a file with a `TODO(you)` and a check that runs with one command. Install nothing.
