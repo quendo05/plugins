@@ -1,6 +1,6 @@
 ---
 name: dojo
-description: "Give the user small coding challenges on what an agent or project changed, in a throwaway folder, and guide them through. Works on finished changes and while an agent is still building. Use for \"let me try that myself\", \"give me a challenge on this\", \"ich will das selbst mal coden\". Use quest to write a real piece of the feature, lore for an explanation without coding."
+description: "Turn a change into small coding challenges in a throwaway folder, even while an agent is still building it. Use for \"let me try that myself\", \"give me a challenge on this\", \"ich will das selbst mal coden\"."
 ---
 
 # Dojo
