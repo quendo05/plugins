@@ -4,6 +4,8 @@ agents write most of the code now. you read the diff, it looks fine, you merge i
 
 **sidequest keeps you in the code.** the agent builds the feature in the background. meanwhile you write one small piece of it yourself, picked to be easy and to stay out of the agent's way. when you're both done, you get feedback on your code and a page of notes you can come back to.
 
+already have a change you don't understand, or an agent in the middle of one? `lore` explains it step by step, and `dojo` turns it into small challenges you can try yourself.
+
 it won't make you faster. on a small feature the agent finishes long before you do. that's fine, your piece waits for you.
 
 ## install
@@ -51,7 +53,7 @@ you get a quest with a file, a few examples, and a command that checks your work
 /sidequest:quiz due dates
 ```
 
-is an agent busy with something big? open a second session in the same project and ask there. neither skill edits the project.
+is an agent busy with something big? open a second session in the same project and use lore or dojo there. neither one edits the project.
 
 ```
 /sidequest:lore what is the agent changing right now?
@@ -73,10 +75,10 @@ nothing is committed unless you ask.
 
 ## principles
 
-- **your piece is real.** the feature calls the function you wrote. a practice exercise is the last resort.
+- **your quest is real.** the feature calls the function you wrote. practice without a feature belongs in dojo.
 - **separate files.** you and the agent never write to the same file, so you can both work at once.
 - **your code stays yours.** claude tells you which input fails and leaves the fix to you.
-- **check the check.** claude solves your quest once in a temp folder before you see it, so a failing test means your code and not a broken test.
+- **check the check.** claude solves your quest or challenge once in a temp folder before you see it, so a failing test means your code and not a broken test.
 - **a wrong note is worse than none.** answers are checked against the code, and a guess is marked as one.
 
 ## make it yours

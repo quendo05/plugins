@@ -1,12 +1,12 @@
 {
   "name": "sidequest",
-  "version": "0.1.0",
-  "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to.",
+  "version": "0.2.0",
+  "description": "understand the code your agent writes. hand-write one small piece of a feature, get changes explained step by step, or practice them in small challenges. notes and a quiz help you remember.",
   "author": {
     "name": "quendo05"
   },
   "homepage": "https://github.com/quendo05/plugins/tree/main/sidequest",
   "repository": "https://github.com/quendo05/plugins",
   "license": "MIT",
-  "keywords": ["learning", "practice", "notes", "quiz", "subagents"]
+  "keywords": ["learning", "practice", "explain", "challenges", "notes", "quiz", "subagents"]
 }

@@ -6,7 +6,7 @@ my claude code plugins. each one is its own folder at the root of this repo, wit
 
 | plugin | what it does |
 |---|---|
-| [sidequest](./sidequest/) | the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to. |
+| [sidequest](./sidequest/) | understand the code your agent writes. hand-write one small piece of a feature, get changes explained step by step, or practice them in small challenges. notes and a quiz help you remember. |
 | [stagecraft](./stagecraft/) | make a talk in two halves: get the content right first, then build clean slides that move only where it helps the story. |
 
 ## install

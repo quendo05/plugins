@@ -8,7 +8,7 @@
     {
       "name": "sidequest",
       "source": "./sidequest",
-      "description": "the agent builds the feature, you hand-write one small piece of it. ends with feedback on your code and notes you can come back to."
+      "description": "understand the code your agent writes. hand-write one small piece of a feature, get changes explained step by step, or practice them in small challenges. notes and a quiz help you remember."
     },
     {
       "name": "stagecraft",
