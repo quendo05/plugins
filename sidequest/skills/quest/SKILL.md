@@ -24,7 +24,7 @@ Pick a piece where all of these hold:
 - It is not auth, payments, or deleting data.
 - The agent needs only its name, parameters, and return value to keep going.
 
-If nothing fits, ask for two or three tests of an existing function. If that doesn't fit either, write a practice exercise on the feature's main concept in `docs/learning/practice/`.
+If nothing fits, ask for two or three tests of an existing function. If that doesn't fit either, start the agent and run [dojo](../dojo/SKILL.md) on the feature's main concept.
 
 If `docs/learning/` has notes, read their "Your quest" sections. Pick a new concept and set the difficulty by the last rating.
 
