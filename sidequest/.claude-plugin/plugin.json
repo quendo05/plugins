@@ -1,6 +1,6 @@
 {
   "name": "sidequest",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "understand the code your agent writes. hand-write one small piece of a feature, get changes explained step by step, or practice them in small challenges. notes and a quiz help you remember.",
   "author": {
     "name": "quendo05"

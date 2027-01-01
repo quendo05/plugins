@@ -12,7 +12,7 @@ Write in the user's language. Change no files: an agent may be working in the pr
 1. Find the change: what the user names, otherwise uncommitted work here or in another worktree (`git worktree list`), otherwise the last commit. If the work is unfinished, say what is still open.
 2. Read the change and the code around it. Look for the reason in commits, comments, and docs. If nobody wrote it down, say "probably".
 3. Answer in two or three sentences: what is different now, and which problem that solves. Then name the one example you'll follow, such as "a link that fails twice", and end your turn.
-4. Follow that example through the code, one step per message. Say what happens, show the few lines that do it, and say why they're there. Explain a technical term the first time you use it. End your turn after each step.
+4. Follow that example through the code, one step per message. Say what happens, show the few lines that do it, and say why they're there. Explain a technical term the first time you use it. End each step by asking "next" or "deeper", then end your turn.
 
 On "next", go to the next step. On "deeper", stay on this step and explain more. Answer a question before you go on. Leave out what they already know. Draw a small diagram when a step involves three or more parts. Don't quiz them.
 
