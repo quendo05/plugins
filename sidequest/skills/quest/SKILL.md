@@ -75,7 +75,7 @@ Say "hint" if you're stuck, "done" when I should look, or "skip".
 ## 3. While both work
 
 - **"hint".** Give one level per ask. First a direction to think in, then the language feature that helps, then the steps in words. Show the solution only when the user asks for it outright.
-- **The agent finishes first.** Read its diff and run the tests. Run the [notes](../notes/SKILL.md) skill without giving away the quest. Then say in a few lines what works now, what waits on the user's piece, and that there's no rush.
+- **The agent finishes first.** Read its diff and run the tests. Run the [notes](../notes/SKILL.md) skill without giving away the quest. If they're in dojo, write the notes after the last challenge. Then say in a few lines what works now, what waits on the user's piece, and that there's no rush.
 - **The user finishes first.** Go to step 4 now.
 - **"skip".** Write the piece yourself and move on. Don't comment on it.
 
