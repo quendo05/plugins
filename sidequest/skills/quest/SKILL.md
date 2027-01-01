@@ -1,6 +1,6 @@
 ---
 name: quest
-description: "Build a feature in the background while the user hand-writes one small, easy piece of it, then review their code and leave notes. Use when the user wants to learn or code something themselves while the agent works: \"give me something to code while you work\", \"I want to learn while you build this\", \"was kann ich solange machen\", \"ich will dabei was lernen\". Not for feature requests without a wish to learn."
+description: "Build a feature in the background while the user hand-writes one small, easy piece of it, then review their code. Use when the user wants to learn or code something themselves while the agent works: \"give me something to code while you work\", \"I want to learn while you build this\", \"was kann ich solange machen\", \"ich will dabei was lernen\". Not for feature requests without a wish to learn."
 ---
 
 # Quest
@@ -75,7 +75,7 @@ Say "hint" if you're stuck, "done" when I should look, or "skip".
 ## 3. While both work
 
 - **"hint".** Give one level per ask. First a direction to think in, then the language feature that helps, then the steps in words. Show the solution only when the user asks for it outright.
-- **The agent finishes first.** Read its diff and run the tests. Run the [notes](../notes/SKILL.md) skill without giving away the quest. If they're in dojo, write the notes after the last challenge. Then say in a few lines what works now, what waits on the user's piece, and that there's no rush.
+- **The agent finishes first.** Read its diff and run the tests. Say in a few lines what works now, what waits on the user's piece, and that there's no rush.
 - **The user finishes first.** Go to step 4 now.
 - **"skip".** Write the piece yourself and move on. Don't comment on it.
 
@@ -90,6 +90,6 @@ Don't edit their code unless they ask, even where you'd write it differently.
 
 ## 5. Wrap up
 
-Once the quest passes and the agent is done, run all the tests. Add "Your quest" to the notes. Ask whether it was too easy, about right, or too hard, and record the answer there.
+Once the quest passes and the agent is done, run all the tests. Offer [notes](../notes/SKILL.md). If they want them, ask whether the quest was too easy, about right, or too hard, and record the answer there.
 
-**Reply:** what the feature does now, the test result, a link to the notes, and the difficulty question. Nothing is committed unless the user asks.
+**Reply:** what the feature does now, the test result, and the offer of notes. Nothing is committed unless the user asks.

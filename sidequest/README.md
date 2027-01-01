@@ -2,7 +2,7 @@
 
 agents write most of the code now. you read the diff, it looks fine, you merge it. three months later you open the file and can't say how any of it works.
 
-**sidequest keeps you in the code.** the agent builds the feature in the background. meanwhile you write one small piece of it yourself, picked to be easy and to stay out of the agent's way. when you're both done, you get feedback on your code and a page of notes you can come back to.
+**sidequest keeps you in the code.** the agent builds the feature in the background. meanwhile you write one small piece of it yourself, picked to be easy and to stay out of the agent's way. when you're both done, you get feedback on your code, and a page of notes if you want one.
 
 already have a change you don't understand, or an agent in the middle of one? `lore` explains it step by step, and `dojo` turns it into small challenges you can try yourself.
 
@@ -41,7 +41,7 @@ you get a quest with a file, a few examples, and a command that checks your work
 | [`/sidequest:notes`](./skills/notes/SKILL.md) | a feature, commit, or file already exists and you want questions and answers to look up later. |
 | [`/sidequest:quiz`](./skills/quiz/SKILL.md) | you want to find out what you still remember. asks one question at a time. |
 
-`quest` runs `notes` for you at the end.
+`quest` offers `notes` at the end.
 
 ### examples
 
